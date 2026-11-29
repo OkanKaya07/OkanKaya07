@@ -1,6 +1,5 @@
 <h1 align="center">Hi, I'm Okan Kaya 👋</h1>
 
-<img align="right" src="assets/okan-kaya.png" alt="Okan Kaya" width="150">
 <h3 align="center">Industrial Mathematics · Python, SQL &amp; Data Science</h3>
 
 I'm an **M.Sc. Industrial Mathematics student at TU Dortmund** and a Mathematics graduate from Yeditepe, where I finished first in my department. My **Python, SQL and Excel** projects focus on data quality, analysis and reproducible results.
@@ -36,6 +35,10 @@ I'm looking for a **working student role in AI or data science in Dortmund and t
     <td align="center" width="100"><img src="assets/icons/motherduck.svg" alt="MotherDuck logo" width="48" height="48"><br><strong>MotherDuck</strong></td>
     <td align="center" width="100"><img src="assets/icons/duckdb.svg" alt="DuckDB logo" width="48" height="48"><br><strong>DuckDB</strong></td>
   </tr>
+  <tr>
+    <td align="center" width="100"><img src="assets/icons/git.png" alt="Git logo from Git for Windows" width="48" height="48"><br><strong>Git</strong></td>
+    <td align="center" width="100"><img src="assets/icons/git-bash.png" alt="Git Bash application icon from Git for Windows" width="48" height="48"><br><strong>Git Bash</strong></td>
+  </tr>
 </table>
 
 **MotherDuck and DuckDB are part of my current SQL learning.** The linked pipeline and reporting projects currently use SQLite.
@@ -60,6 +63,8 @@ VS Code, Anaconda and Seaborn are tools I'm exploring alongside my coursework an
 </table>
 
 ## Recently
+
+- Keeping my SQL and Git Bash practice in [My Data Engineering Journey](https://github.com/OkanKaya07/my-data-engineering-journey), with original MotherDuck queries, English notes and executed examples.
 
 - In **Simulation Techniques**, I've been working with **PowerShell, Python and Visual Studio** as part of my Industrial Mathematics MSc.
 - In **Applied Numerical Computing and Deep Learning in Python**, I'm revisiting **Python fundamentals** and studying **numerical computing methods and machine learning**, building on what I already know.

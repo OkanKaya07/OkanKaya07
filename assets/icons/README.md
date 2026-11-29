@@ -19,3 +19,6 @@ Devicon is distributed under the MIT License; the copyright and permission notic
 ## Microsoft Excel
 
 `excel.svg` is Microsoft's recognizable 2019 Excel icon, copied without modification from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Microsoft_Office_Excel_%282019%E2%80%932025%29.svg) on 2026-11-19. The file page credits Microsoft Corporation and lists the logo as public domain under PD-textlogo, with trademark restrictions. [Original SVG](https://upload.wikimedia.org/wikipedia/commons/e/e3/Microsoft_Office_Excel_%282019%E2%80%932025%29.svg).
+
+
+Git and Git Bash: the genuine Git for Windows icon extracted from the installed `git-for-windows.ico`. Git Bash ships with Git for Windows and uses this application icon; no separate invented logo is used. Source: https://gitforwindows.org/ and https://github.com/git-for-windows/git. The marks belong to their respective owners.
