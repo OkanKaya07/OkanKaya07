@@ -1,10 +1,14 @@
 <h1 align="center">Hi, I'm Okan Kaya 👋</h1>
 
-<h3 align="center">Industrial Mathematics · Python, SQL &amp; Data Science</h3>
+<h3 align="center">Industrial Mathematics · Data Analytics &amp; Data Engineering</h3>
 
-I'm an **M.Sc. Industrial Mathematics student at TU Dortmund** and a Mathematics graduate from Yeditepe, where I finished first in my department. My **Python, SQL and Excel** projects focus on data quality, analysis and reproducible results.
+I'm studying **M.Sc. Industrial Mathematics at TU Dortmund**, after graduating first in Mathematics at Yeditepe University. I enjoy working through a dataset from its raw records to a result I can explain: checking missing values, writing SQL summaries and comparing the output with the source.
 
-I'm looking for a **working student role in AI or data science in Dortmund and the surrounding area**.
+I'm looking for a **working student role in data analytics, data engineering or AI in Dortmund and the surrounding NRW area**, alongside my studies. I can work **15–20 hours per week**, with expected graduation in **June 2028**.
+
+At Yeditepe's International Office, I prepared application and enrollment reports in Excel and maintained Salesforce records. My personal projects build on that interest in keeping information useful and consistent.
+
+[Project portfolio](https://github.com/OkanKaya07/data-science-portfolio) · [SQL learning journal](https://github.com/OkanKaya07/my-data-engineering-journey) · [LinkedIn](https://www.linkedin.com/in/okan-kaya-708a2a279)
 
 ## Selected projects
 
@@ -13,6 +17,7 @@ I'm looking for a **working student role in AI or data science in Dortmund and t
 - **[Air-quality validation pipeline](https://github.com/OkanKaya07/data-science-portfolio/tree/main/projects/05-python-air-quality)** — Parsed **9,357 observations** into SQLite, preserved missing values as `NULL`, and checked duplicate timestamps and repeated loading.
   [Code](https://github.com/OkanKaya07/data-science-portfolio/blob/main/projects/05-python-air-quality/air_quality.py) · [Tests](https://github.com/OkanKaya07/data-science-portfolio/blob/main/projects/05-python-air-quality/test_air_quality.py) · [Results](https://github.com/OkanKaya07/data-science-portfolio/blob/main/projects/05-python-air-quality/reports/daily_summary.csv)
 - **[Excel bike rental dashboard](https://github.com/OkanKaya07/data-science-portfolio/tree/main/projects/04-excel-bike-operations)** — A filterable workbook covering **731 days**, with **3,292,679 rentals reconciled to the source with zero difference**.
+- **[Bank campaign propensity](https://github.com/OkanKaya07/data-science-portfolio/tree/main/projects/09-bank-campaign-propensity)** — Compared models on earlier campaign records and evaluated the chosen model on later records. Call duration is excluded because it would not be available before a call. The README explains the changing subscription rates and why the results are historical, rather than a forecast of business gains.
 
 [All nine projects, including machine learning and bioinformatics](https://github.com/OkanKaya07/data-science-portfolio) · [My website](https://okankaya07.github.io/)
 
@@ -45,7 +50,7 @@ I'm looking for a **working student role in AI or data science in Dortmund and t
 
 ## Libraries and learning tools
 
-VS Code, Anaconda and Seaborn are tools I'm exploring alongside my coursework and projects.
+I use VS Code and Conda environments to run the Python projects. The linked READMEs include setup commands, code, charts and checks. I'm continuing to learn the libraries below through coursework and practice.
 
 <table align="center">
   <tr>
@@ -86,7 +91,7 @@ VS Code, Anaconda and Seaborn are tools I'm exploring alongside my coursework an
 
 I use **ChatGPT, Codex, Gemini, Google Antigravity and Claude Code** to support coding, documentation and debugging. I'm exploring **subagent workflows** for planning, implementation and review, and check generated code against source data and tests.
 
-I'm also exploring **ChatGPT Data** for assisted analysis. The educational portfolio describes AI assistance and links the code, source data and validation checks.
+I'm also exploring **ChatGPT Data** for assisted analysis. My project pages explain the data, analysis choices and limitations, with code and saved results to inspect.
 
 ## Connect with me
 
